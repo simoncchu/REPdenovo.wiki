@@ -94,3 +94,20 @@ CONTIGS_MERGER_PATH: set to the path of ContigsMerger executable. If put at the 
 OUTPUT_FOLDER : where to output the results. It is relative to the installation folder of REPdenovo.
 
 VERBOSE. If set to be 1, output more information about the current running states of REPdenovo.
+
+
+## **Basic usage**
+Run the assembly part:
+
+python ./main.py Assembly configuration-file-name raw-reads-file-name 
+ 
+Then run the scaffolding and analysis part:
+
+python ./main.py Scaffolding configuration-file-name raw-reads-file-name
+
+## **Ouptput**
+Two main output:
+
+contigs.fa which contains the constructed and merged contigs.
+
+X_contig_pairs_info.txt_cov_info_with_cutoff.txt contains the repeat coverage information.
