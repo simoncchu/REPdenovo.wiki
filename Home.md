@@ -31,6 +31,9 @@ First, download the whole folder from https://github.com/Reedwarbler/REPdenovo, 
 By default, users can directly run the tool and there is no need to install if you have all the dependencies installed. However, on some machines users may fail to run the pre-compiled tools TERefiner_1 and ContigsMerger, then users need to compile by themselves and run the follow commands:
 
 cd TERefiner  &&  make  &&  cd .. 
+
 cd ContigsMerger-v0.1.9  &&  make  &&  cd .. 
+
 cp ./TERefiner/TERefiner_1 ./  &&  cp ./ContigsMerger-v0.1.9/ContigsMerger ./ 
+
 chmod +x ./TERefiner_1  &&  chmod +x ./ContigsMerger 
