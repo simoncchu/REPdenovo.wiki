@@ -25,4 +25,12 @@ functionalities than REPARK. REPdenovo supports the following main functionaliti
 
 4. Sequence processing utilities. These include the commonly used samtools. Our code also uses bamtools (https://github.com/pezmaster31/bamtools), but bamtools is not required to be installed.
 
-Download and Install
+## **Download and Install**
+First, download the whole folder from https://github.com/Reedwarbler/REPdenovo, including the subfolder TERefiner and ContigsMerger-v0.1.9.
+
+By default, users can directly run the tool and there is no need to install if you have all the dependencies installed. However, on some machines users may fail to run the pre-compiled tools TERefiner_1 and ContigsMerger, then users need to compile by themselves and run the follow commands:
+
+cd TERefiner  &&  make  &&  cd .. 
+cd ContigsMerger-v0.1.9  &&  make  &&  cd .. 
+cp ./TERefiner/TERefiner_1 ./  &&  cp ./ContigsMerger-v0.1.9/ContigsMerger ./ 
+chmod +x ./TERefiner_1  &&  chmod +x ./ContigsMerger 
