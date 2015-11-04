@@ -18,13 +18,15 @@ REPdenovo supports the following main functionalities.
 2. Scaffolding. We use paired-end reads to connect repeat contigs into scaffolds, also provide the average coverage (indicates the copy number) for each constructed repeats.
 
 ## **Dependencies**
-1. A k-mer counting tool. REPdenovo uses Jellyfish program for performing k-mer counting. Jellyfish can be downloaded from https://github.com/gmarcais/Jellyfish.
+1. Python 2.7 or higher version is required to run REPdenovo. 
 
-2. A reads assembler. REPdenovo uses Velvet at this point. In the future, we may support different assembler. Velvet can be downloaded from: https://www.ebi.ac.uk/~zerbino/velvet/. Caution: if you want to assemble k-mers that are longer than 30 bp, you need to recompile Velvet to let it work with longer sequence length. For example: make ’MAXKMERLENGTH=60’. This makes Velvet work for k-mer length up to 60. 
+2. A k-mer counting tool. REPdenovo uses Jellyfish program for performing k-mer counting. Jellyfish can be downloaded from https://github.com/gmarcais/Jellyfish.
 
-3. Reads mapping. REPdenovo uses BWA. BWA can be downloaded from https://github.com/lh3/bwa.
+3. A reads assembler. REPdenovo uses Velvet at this point. In the future, we may support different assembler. Velvet can be downloaded from: https://www.ebi.ac.uk/~zerbino/velvet/. Caution: if you want to assemble k-mers that are longer than 30 bp, you need to recompile Velvet to let it work with longer sequence length. For example: make ’MAXKMERLENGTH=60’. This makes Velvet work for k-mer length up to 60. 
 
-4. Sequence processing utilities. These include the commonly used samtools. Our code also uses bamtools (https://github.com/pezmaster31/bamtools), but bamtools is not required to be installed.
+4. Reads mapping. REPdenovo uses BWA. BWA can be downloaded from https://github.com/lh3/bwa.
+
+5. Sequence processing utilities. These include the commonly used samtools. Our code also uses bamtools (https://github.com/pezmaster31/bamtools), but bamtools is not required to be installed.
 
 ## **Download and Install**
 First, download the whole folder from https://github.com/Reedwarbler/REPdenovo, including the subfolder TERefiner and ContigsMerger-v0.1.9.
