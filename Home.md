@@ -9,8 +9,9 @@ REPdenovo: Inferring de novo repeat motifs from short sequence reads, PLoS One, 
 Please check back this site for more up-to-date information on citing this software.
 
 ## **Functionalities and Usage of REPdenovo**
-Based on the simple idea of frequent k-mer assembly, REPdenovo provides much more
-functionalities than REPARK. REPdenovo supports the following main functionalities. 
+REPdenovo is designed for constructing repeats directly from sequence reads. It based on the idea of frequent k-mer assembly. REPdenovo provides many
+functionalities, and can generate much longer repeats than existing tools.
+REPdenovo supports the following main functionalities. 
 
 1. Assembly. This step performs k-mer counting. Then we find frequent k-mers whose frequencies are over certain threshold. We then assemble these frequent k-mers into consensus repeats (in the form of contigs). Then we merge the constructed contigs to more completeness ones.
 
